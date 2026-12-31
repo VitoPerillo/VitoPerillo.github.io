@@ -1,0 +1,17 @@
+# AHÓ ROMA — scheda privacy per il rilascio, 31/12/2026
+Stato: proposta di istruttoria e policy tecnica, NON informativa finale pubblicabile. Non sostituisce la convalida del titolare.
+## Confermato
+Titolare definitivo Yoganostress ACSD; recapito presidiato info@yoganostress.it (mandato espresso 31/12). CF già documentato nel registro. Non trasferire dati tra progetti.
+## Trattamenti rilevati dal Worker v554
+- Fruizione notizie e servizi: infrastruttura Cloudflare HTTP, database D1 e media KV; valutare interesse legittimo per sicurezza e funzionamento, bilanciamento e minimizzazione. Preferenza quartiere nel localStorage; geolocalizzazione su richiesta browser, coordinate elaborate localmente nel codice verificato. Non attribuire consenso generalizzato; documentare revoca/rimozione e assenza di tracking non verificato.
+- Accesso amministrativo: cookie tecnico HttpOnly/Secure/SameSite Strict, sessione 30 giorni, codici 10 minuti; sicurezza/accesso autorizzato. Brevo configurato per email, DPA e trasferimenti da attestare.
+- Invii eventi/attività e segnalazioni: email, hash, payload, token, eventuali media, revisione; proposta art. 6(1)(b) per prestazione richiesta ove applicabile, oppure 6(1)(f) con valutazione documentata, consenso separato per finalità opzionali. Nessuna pubblicazione automatica di dati personali. Gestione delle opposizioni, rettifica ed eliminazione, incluse copie media e backup, da collaudare.
+- Segnalazioni su contenuti: dettagli, motivo, hash email facoltativo; interesse legittimo proposto per moderazione/sicurezza, obbligo legale soltanto se concretamente applicabile.
+- Ordini pubblicitari: modulo dimostrativo, nessun pagamento; proposta 6(1)(b) se richiesta precontrattuale effettiva, altrimenti finalità test solo dati sintetici o diversa base documentata.
+- Gemini: nessun binding GEMINI_API_KEY nella versione verificata; non dichiarare trattamenti AI esterni attivi. Publisher deterministico senza servizi AI.
+## Conservazione
+Già nel codice: ingest conclusi 30g, job/log info 14g, warning/error 90g, rate limit alla scadenza, azzeramento token invii scaduti. Nuovo candidato (NON attivo): sessioni scadute, codici scaduti oltre 1g, invii respinti o non verificati scaduti oltre 30g soltanto senza media e contenuto associato, segnalazioni risolte oltre 90g, ordini demo respinti/annullati oltre 90g. Mai cancellare automaticamente held/open, pubblicati o media. Per essi definire riesame periodico, criteri di eliminazione caso per caso ed eventuali obblighi di conservazione; verificare backup/restore e KV. I dati reali non sono stati alterati.
+## Responsabili e trasferimenti
+Cloudflare DPA ufficiale https://www.cloudflare.com/cloudflare-customer-dpa/ e Reg. UE 2016/679 https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679. DPA pubblicato non equivale ad adesione dell'account; attestare contratto applicabile Cloudflare e Brevo, subresponsabili, localizzazioni e meccanismi di trasferimento ove applicabili. Non leggere segreti né accettare contratti nuovi senza mandato specifico.
+## Gate
+Titolare e recapito: PASS conferma. Basi e retention: proposta da valida approvazione, inclusa gestione diritti e backup; non impostare flag prima di evidenza. DPA/trasferimenti: NON VERIFICATO. Mantenere /privacy 503 fino a validazione; finalizzare informativa con contatti, finalità, basi, destinatari, conservazione, diritti/reclamo, natura facoltativa/obbligatoria dei dati ed effetti. Nessuna attestazione di conformità o autorizzazione generale delle fonti.
