@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-27",
+  "version": "2026-12-31",
   "status": "candidate_only_not_loaded_at_runtime",
   "activation_requires": [
     "source XML and parser E2E",
@@ -51,6 +51,25 @@
         ]
       },
       "notes": "Never autopublish emergencies. XML endpoint identified; item parsing not verified."
+    },
+    {
+      "name": "Città metropolitana di Roma Capitale — Novità",
+      "url": "https://cittametropolitanaroma.it/novita",
+      "rights_url": "https://www.cittametropolitanaroma.it/note-legali/",
+      "license": "CC BY 4.0 stated; restrictive clauses and item exceptions require validation",
+      "attribution": "Fonte: Città metropolitana di Roma Capitale",
+      "source_type": "official",
+      "parser_type": "html",
+      "trust_level": 95,
+      "usage_policy": "discovery",
+      "active": 0,
+      "interval_minutes": 60,
+      "config_json": {
+        "adapter": "aho_cmrc_discovery_v1",
+        "poll_kind": "feed",
+        "autonomy_rights_verified": false
+      },
+      "notes": "Only canonical institutional service URLs; restricted/sensitive list entries excluded; discovery-only, no dates inferred. HTML live fetch/parser and individual rights not certified. Do not activate pending privacy GO."
     }
   ],
   "pending_rights": [
