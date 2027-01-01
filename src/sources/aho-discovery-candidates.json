@@ -63,7 +63,7 @@
       "trust_level": 95,
       "usage_policy": "discovery",
       "active": 0,
-      "interval_minutes": 60,
+      "interval_minutes": 30,
       "config_json": {
         "adapter": "aho_cmrc_discovery_v1",
         "poll_kind": "feed",
@@ -78,10 +78,20 @@
             "format": "digital_lab_training_v1",
             "publication_date": "2026-12-30",
             "expires_at": "2027-01-02T00:00:00Z"
+          },
+          "https://cittametropolitanaroma.it/novita/16-dicembre-2026-incontro-pubblico-verso-il-contratto-di-fiume-almone": {
+            "url": "https://cittametropolitanaroma.it/novita/16-dicembre-2026-incontro-pubblico-verso-il-contratto-di-fiume-almone",
+            "scope": "institutional_facts_only",
+            "license": "CC-BY-4.0",
+            "format": "almone_roadmap_v1",
+            "publication_date": "2026-12-30",
+            "expires_at": "2027-01-02T00:00:00Z"
           }
         }
       },
-      "notes": "Inactive candidate only (active=0, discovery). Individual institutional Digital Lab facts independently reviewed against official article and note legali; excludes third-party text/images, individuals and quotations. New deterministic draft requires fresh matching primary-source facts and exact grant, with expiry and publication-time recheck. No other item authorized. Actual Preview fetch and privacy GO required before LIVE. LIVE classification Roma / avvisi utili (area_id 1, category_id 5); do not use these IDs blindly in Preview."
+      "notes": "Inactive candidate only (active=0, discovery). Individual institutional Digital Lab facts independently reviewed against official article and note legali; excludes third-party text/images, individuals and quotations. New deterministic draft requires fresh matching primary-source facts and exact grant, with expiry and publication-time recheck. Second scope: Almone roadmap, only own institutional facts and future timetable as planned (not completion); no persons, photos or quotations. Both grants expire 02/01 00 UTC. No other item authorized. Actual Preview fetch and privacy GO required before LIVE. LIVE classification Roma / avvisi utili (area_id 1, category_id 5); do not use these IDs blindly in Preview. IDs only for LIVE registered source, map geography independently for Preview.",
+      "area_id": 1,
+      "category_id": 5
     }
   ],
   "pending_rights": [
