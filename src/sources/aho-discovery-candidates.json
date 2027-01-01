@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31",
+  "version": "2027-01-01",
   "status": "candidate_only_not_loaded_at_runtime",
   "activation_requires": [
     "source XML and parser E2E",
@@ -56,7 +56,7 @@
       "name": "Città metropolitana di Roma Capitale — Novità",
       "url": "https://cittametropolitanaroma.it/novita",
       "rights_url": "https://www.cittametropolitanaroma.it/note-legali/",
-      "license": "CC BY 4.0 stated; restrictive clauses and item exceptions require validation",
+      "license": "CC BY 4.0 for institutional own material; third-party and exceptions excluded; item-scoped grant only",
       "attribution": "Fonte: Città metropolitana di Roma Capitale",
       "source_type": "official",
       "parser_type": "html",
@@ -67,9 +67,21 @@
       "config_json": {
         "adapter": "aho_cmrc_discovery_v1",
         "poll_kind": "feed",
-        "autonomy_rights_verified": false
+        "autonomy_rights_verified": true,
+        "autonomy_format": "cmrc_training_notice",
+        "autonomy_rights_ref": "https://www.cittametropolitanaroma.it/note-legali/",
+        "cmrc_item_grants": {
+          "https://cittametropolitanaroma.it/novita/il-20-gennaio-parte-digital-lab-una-nuova-opportunita-di-crescita-digitale-le-pmi-e-i": {
+            "url": "https://cittametropolitanaroma.it/novita/il-20-gennaio-parte-digital-lab-una-nuova-opportunita-di-crescita-digitale-le-pmi-e-i",
+            "scope": "institutional_facts_only",
+            "license": "CC-BY-4.0",
+            "format": "digital_lab_training_v1",
+            "publication_date": "2026-12-30",
+            "expires_at": "2027-01-02T00:00:00Z"
+          }
+        }
       },
-      "notes": "Only canonical institutional service URLs; restricted/sensitive list entries excluded; discovery-only, no dates inferred. HTML live fetch/parser and individual rights not certified. Do not activate pending privacy GO."
+      "notes": "Inactive candidate only (active=0, discovery). Individual institutional Digital Lab facts independently reviewed against official article and note legali; excludes third-party text/images, individuals and quotations. New deterministic draft requires fresh matching primary-source facts and exact grant, with expiry and publication-time recheck. No other item authorized. Actual Preview fetch and privacy GO required before LIVE. LIVE classification Roma / avvisi utili (area_id 1, category_id 5); do not use these IDs blindly in Preview."
     }
   ],
   "pending_rights": [
